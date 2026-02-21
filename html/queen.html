@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <title>Music Guesser</title>
+    <!-- Favicon (ícono del sitio) -->
+    <link rel="icon" href="assets/logo-gamescrolls.png" type="image/png">
+    <meta name="description" content="Guías de videojuegos, trucos, secretos y más. Encuentra todo lo que necesitas para tus juegos favoritos." />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="keywords" content="videojuegos, guias, Guias de videojuegos" />
+    <meta name="author" content="BulleTq" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph para redes sociales (mejora visual al compartir enlaces) -->
+    <meta property="og:title" content="Game Scrolls || Guías de videojuegos">
+    <meta property="og:description" content="Guías de videojuegos, trucos, secretos y más. Encuentra todo lo que necesitas para tus juegos favoritos.">
+    <meta property="og:image" content="https://tusitio.com/imagen.jpg">
+    <meta property="og:url" content="https://tusitio.com/pagina">
+    <meta property="og:type" content="website">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@GameScrolls">
+    <meta name="twitter:creator" content="@GameScrollsAdmin">
+    <meta name="twitter:title" content="Game Scrolls || Guías de videojuegos">
+    <meta name="twitter:description" content="Descubre guías, trucos y secretos para tus juegos favoritos.">
+    <meta name="twitter:image" content="https://tusitio.com/imagen.jpg">
+
+    <!-- Canonical URL (evita contenido duplicado) -->
+    <link rel="canonical" href="https://tusitio.com/pagina" />
+
+    <!-- Hojas de estilo y scripts necesarios -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <main>
+        <h1>Music Guesser</h1>
+        <h2 class="subtitle">Demuestra cuanto sabes de música!</h2>
+        <div class="band-title">
+            <img src="../assets/queen.png" alt="Logo Queen" class="banda-portada">
+            <h3>Queen</h3>
+        </div>
+        <h4>Dale al boton para empezar!</h4>
+        <div class="button-container">
+            <button id="startButton" class="button escala">Iniciar</button>
+        </div>
+        <div id="gameMenu" hidden class="game-menu">
+            <input type="text" name="respuesta" id="respuesta" class="text-input" placeholder="Escribe tu respuesta aquí" >
+            <button id="restartButton" class="restart-btn escala"><i class="fa fa-refresh" aria-hidden="true"></i></button>
+        </div>
+        <section>
+            <div class="contenedor" id="contenedor">
+                
+            </div>
+        </section>
+    </main>
+    <footer>
+
+    </footer>
+    <script src="../js/features.js"></script>
+</body>
+</html>
