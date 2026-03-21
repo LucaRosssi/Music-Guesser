@@ -37,23 +37,118 @@
 </head>
 <body>
     <main>
-        <h1>Music Guesser</h1>
-        <h2 class="subtitle">Demuestra cuanto sabes de música!</h2>
+        <nav>
+            <a href="../index.html" class="nav-link"><i class="fa fa-home nav-icon" aria-hidden="true"></i></a>
+            <!-- <h1>Music Guesser</h1> -->
+        </nav>
         <div class="band-title">
             <img src="../assets/guns-n-roses.png" alt="Logo Guns N' Roses" class="banda-portada">
             <h3>Guns N' Roses</h3>
         </div>
-        <h4>Dale al boton para empezar!</h4>
-        <div class="button-container">
-            <button id="startButton" class="button escala">Iniciar</button>
-        </div>
-        <div id="gameMenu" hidden class="game-menu">
-            <input type="text" name="respuesta" id="respuesta" class="text-input" placeholder="Escribe tu respuesta aquí" >
-            <button id="restartButton" class="restart-btn escala"><i class="fa fa-refresh" aria-hidden="true"></i></button>
-        </div>
+        <h4>Escribi el nombre de la cancion!</h4>
+        <div id="gameMenu" class="game-menu">
+            <form>
+                <input type="text" name="respuesta" id="respuesta" class="text-input">
+            </form>
+            <button type="button" id="restartButton" class="restart-btn escala"><i class="fa fa-refresh" aria-hidden="true"></i></button>
+        </div> 
         <section>
             <div class="contenedor" id="contenedor">
-                
+                <div class= "disc-container">
+                    <img src="../assets/appetite-for-destruction.png" alt="Appetite for Destruction" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Welcome to the Jungle</p>
+                        <p class="song-hidden">It's so easy</p>
+                        <p class="song-hidden">Nightrain</p>
+                        <p class="song-hidden">Out Ta Get Me</p>
+                        <p class="song-hidden">Mr. Brownstone</p>
+                        <p class="song-hidden">Paradise City</p>
+                        <p class="song-hidden">My Michelle</p>
+                        <p class="song-hidden">Think About You</p>
+                        <p class="song-hidden">Sweet Child O' Mine</p>
+                        <p class="song-hidden">You're Crazy</p>
+                        <p class="song-hidden">Anything Goes</p>
+                        <p class="song-hidden">Rocket Queen</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/gnr-lies.png" alt="GNR Lies" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Reckless Life</p>
+                        <p class="song-hidden">Nice Boys</p>
+                        <p class="song-hidden">Move To The City</p>
+                        <p class="song-hidden">Mama Kin</p>
+                        <p class="song-hidden">Patience</p>
+                        <p class="song-hidden">Used to Love Her</p>
+                        <p class="song-hidden">You're Crazy</p>
+                        <p class="song-hidden">One in a Million</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/use-your-illusion.png" alt="Use Your Illusion I" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Right Next Door To Hell</p>
+                        <p class="song-hidden">Dust N' Bones</p>
+                        <p class="song-hidden">Live and Let Die</p>
+                        <p class="song-hidden">Dont Cry (Original)</p>
+                        <p class="song-hidden">Perfect Crime</p>
+                        <p class="song-hidden">You Ain't The First</p>
+                        <p class="song-hidden">Bad Obsession</p>
+                        <p class="song-hidden">Back of Bitch</p>
+                        <p class="song-hidden">Double Talkin' Jive</p>
+                        <p class="song-hidden">November Rain</p>
+                        <p class="song-hidden">The Garden</p>
+                        <p class="song-hidden">Garden of Eden</p>
+                    </div>
+                    <div class="songs">
+                        <p class="song-hidden">Don't Damn Me</p>
+                        <p class="song-hidden">Bad Apples</p>
+                        <p class="song-hidden">Dead Horse</p>
+                        <p class="song-hidden">Coma</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/use-your-illusion-2.png" alt="Use Your Illusion II" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Civil War</p>
+                        <p class="song-hidden">14 Years</p>
+                        <p class="song-hidden">Yestardays</p>
+                        <p class="song-hidden">Knockin' On Heaven's Door</p>
+                        <p class="song-hidden">Get In The Ring</p>
+                        <p class="song-hidden">Shotgun Blues</p>
+                        <p class="song-hidden">Breakdown</p>
+                        <p class="song-hidden">Pretty Tied Up</p>
+                        <p class="song-hidden">Locomotive (Complicity)</p>
+                        <p class="song-hidden">So Fine</p>
+                        <p class="song-hidden">Estranged</p>
+                    </div>
+                    <div class="songs">
+                        <p class="song-hidden">You Could Be Mine</p>
+                        <p class="song-hidden">Don't Cry</p>
+                        <p class="song-hidden">My Workd</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/chinese-democracy.png" alt="Chinese Democracy" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Chinese Democracy</p>
+                        <p class="song-hidden">Shackler's Revenge</p>
+                        <p class="song-hidden">Better</p>
+                        <p class="song-hidden">Street Of Dreams</p>
+                        <p class="song-hidden">If The World</p>
+                        <p class="song-hidden">There Was A Time</p>
+                        <p class="song-hidden">Catcher In The Rye</p>
+                        <p class="song-hidden">Scraped</p>
+                        <p class="song-hidden">Riad N' The Bedouins</p>
+                        <p class="song-hidden">Sorry</p>
+                        <p class="song-hidden">I.R.S.</p>
+                        <p class="song-hidden">Madagascar</p>
+                    </div>
+                    <div class="songs">
+                        <p class="song-hidden">This I Love</p>
+                        <p class="song-hidden">Prostitute</p>
+                    </div>
+                </div>
             </div>
         </section>
     </main>
@@ -61,5 +156,6 @@
 
     </footer>
     <script src="../js/features.js"></script>
+    <script src="../js/hideen.js"></script>
 </body>
 </html>

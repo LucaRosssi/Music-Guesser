@@ -37,23 +37,292 @@
 </head>
 <body>
     <main>
-        <h1>Music Guesser</h1>
-        <h2 class="subtitle">Demuestra cuanto sabes de música!</h2>
+        <nav>
+            <a href="../index.html" class="nav-link"><i class="fa fa-home nav-icon" aria-hidden="true"></i></a>
+            <!-- <h1>Music Guesser</h1> -->
+        </nav>
         <div class="band-title">
             <img src="../assets/acdc.png" alt="Logo AC/DC" class="banda-portada">
             <h3>AC/DC</h3>
         </div>
-        <h4>Dale al boton para empezar!</h4>
-        <div class="button-container">
-            <button id="startButton" class="button escala">Iniciar</button>
-        </div>
-        <div id="gameMenu" hidden class="game-menu">
-            <input type="text" name="respuesta" id="respuesta" class="text-input" placeholder="Escribe tu respuesta aquí" >
-            <button id="restartButton" class="restart-btn escala"><i class="fa fa-refresh" aria-hidden="true"></i></button>
-        </div>
+        <h4>Escribi el nombre de la cancion!</h4>
+        <div id="gameMenu" class="game-menu">
+            <form>
+                <input type="text" name="respuesta" id="respuesta" class="text-input">
+            </form>
+            <button type="button" id="restartButton" class="restart-btn escala"><i class="fa fa-refresh" aria-hidden="true"></i></button>
+        </div>   
         <section>
             <div class="contenedor" id="contenedor">
-                
+                <div class= "disc-container">
+                    <img src="../assets/acdc-1.png" alt="High Voltage" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">It's A Long Way To The Top</p>
+                        <p class="song-hidden">Rock 'N' Roll Singer</p>
+                        <p class="song-hidden">The Jack</p>
+                        <p class="song-hidden">Live Wire</p>
+                        <p class="song-hidden">T.N.T</p>
+                        <p class="song-hidden">Can I Sit Next to Your Girl</p>
+                        <p class="song-hidden">Little Lover</p>
+                        <p class="song-hidden">She's Got Balls</p>
+                        <p class="song-hidden">High Voltage</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/acdc-2.png" alt="Dirty Deeds Done Dirt Cheap" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Dirty Deeds Done Dirt Cheap</p>
+                        <p class="song-hidden">Love at First Feel</p>
+                        <p class="song-hidden">Big Balls</p>
+                        <p class="song-hidden">Rocker</p>
+                        <p class="song-hidden">Problem Child</p>
+                        <p class="song-hidden">There's Gonna Be Some Rockin'</p>
+                        <p class="song-hidden">Ain't No Fun</p>
+                        <p class="song-hidden">Ride On</p>
+                        <p class="song-hidden">Squeeler</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/acdc-3.png" alt="Let There Be Rock" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Go Down</p>
+                        <p class="song-hidden">Dog Eat Dog</p>
+                        <p class="song-hidden">Let There Be Rock</p>
+                        <p class="song-hidden">Bad Boy Boogie</p>
+                        <p class="song-hidden">Problem Child</p>
+                        <p class="song-hidden">Overdose</p>
+                        <p class="song-hidden">Hell Ain't Bad Place to Be</p>
+                        <p class="song-hidden">Whole Lotta Rosie</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/acdc-4.png" alt="Powerage" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Rock'N'Roll Damnation</p>
+                        <p class="song-hidden">Down Payment Blues</p>
+                        <p class="song-hidden">Gimme a Bullet</p>
+                        <p class="song-hidden">Riff Raff</p>
+                        <p class="song-hidden">Sin City</p>
+                        <p class="song-hidden">What's Next to the Moon</p>
+                        <p class="song-hidden">Gone Shootin'</p>
+                        <p class="song-hidden">Up to My Neck in You</p>
+                        <p class="song-hidden">Kicked in the Teeth</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/acdc-5.png" alt="Highway to Hell" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Highway to Hell</p>
+                        <p class="song-hidden">Girls Got Rhythm</p>
+                        <p class="song-hidden">Walk All Over You</p>
+                        <p class="song-hidden">Touch Too Much</p>
+                        <p class="song-hidden">Beating Around the Bush</p>
+                        <p class="song-hidden">Shot Down in Flames</p>
+                        <p class="song-hidden">Get It Hot</p>
+                        <p class="song-hidden">If you Want Blood (You've Got It)</p>
+                        <p class="song-hidden">Love Hungry Man</p>
+                        <p class="song-hidden">Night Prowler</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/acdc-6.png" alt="Back In Black" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Hells Bells</p>
+                        <p class="song-hidden">Shoot to Thrill</p>
+                        <p class="song-hidden">What Do You Do for Money Honey</p>
+                        <p class="song-hidden">Givin the Dog a Bone</p>
+                        <p class="song-hidden">Let Me Put My Love Into You</p>
+                        <p class="song-hidden">Back in Black</p>
+                        <p class="song-hidden">You Shook Me All Night Long</p>
+                        <p class="song-hidden">Have a Drink on Me</p>
+                        <p class="song-hidden">Shake a Leg</p>
+                        <p class="song-hidden">Rock and Roll Ain't Noise Pollution</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/acdc-7.png" alt="For Those About To Rock (We Salute You)" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">For Those About To Rock</p>
+                        <p class="song-hidden">I Put the Finger on You</p>
+                        <p class="song-hidden">Let's Get It Up</p>
+                        <p class="song-hidden">Inject the Venom</p>
+                        <p class="song-hidden">Snowballed</p>
+                        <p class="song-hidden">Evil Walks</p>
+                        <p class="song-hidden">C.O.D</p>
+                        <p class="song-hidden">Breaking the Rules</p>
+                        <p class="song-hidden">Night of the Long Knives</p>
+                        <p class="song-hidden">Spellbound</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/acdc-8.png" alt="Flick of the Switch" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Rising Power</p>
+                        <p class="song-hidden">This House Is on Fire</p>
+                        <p class="song-hidden">Flick of the Switch</p>
+                        <p class="song-hidden">Nervous Shakedown</p>
+                        <p class="song-hidden">Landslide</p>
+                        <p class="song-hidden">Guns for Hire</p>
+                        <p class="song-hidden">Deep in the Hole</p>
+                        <p class="song-hidden">Bedlam in Belgium</p>
+                        <p class="song-hidden">Badlands</p>
+                        <p class="song-hidden">Brain Shake</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/acdc-9.png" alt="Fly of the Wall" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Fly on the Wall</p>
+                        <p class="song-hidden">Shake Your Foundations</p>
+                        <p class="song-hidden">First Blood</p>
+                        <p class="song-hidden">Danger</p>
+                        <p class="song-hidden">Sink the Pink</p>
+                        <p class="song-hidden">Playing with Girls</p>
+                        <p class="song-hidden">Stand Up</p>
+                        <p class="song-hidden">Hell or High Water</p>
+                        <p class="song-hidden">Back in Business</p>
+                        <p class="song-hidden">Send for the Man</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/acdc-10.png" alt="Who Made Who" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Who Made Who</p>
+                        <p class="song-hidden">You Shook Me All Night Long</p>
+                        <p class="song-hidden">D.T.</p>
+                        <p class="song-hidden">Sink the Pink</p>
+                        <p class="song-hidden">Ride On</p>
+                        <p class="song-hidden">Hells Bells</p>
+                        <p class="song-hidden">Shake Your Foundations</p>
+                        <p class="song-hidden">Chase the Ace</p>
+                        <p class="song-hidden">For Those About To You</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/acdc-11.png" alt="Blow Up Your Video" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Heatseeker</p>
+                        <p class="song-hidden">That's the Way I Wanna Rock'N'Roll</p>
+                        <p class="song-hidden">Meanstreak</p>
+                        <p class="song-hidden">Go Zone</p>
+                        <p class="song-hidden">Kissin' Dynamite</p>
+                        <p class="song-hidden">Some Sin for Nuthin'</p>
+                        <p class="song-hidden">Ruff Stuff</p>
+                        <p class="song-hidden">Two's Up</p>
+                        <p class="song-hidden">This Means War</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/acdc-12.png" alt="The Razors Edge" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Thunderstruck</p>
+                        <p class="song-hidden">Fire Your Guns</p>
+                        <p class="song-hidden">Moneytalks</p>
+                        <p class="song-hidden">The Razors Edge</p>
+                        <p class="song-hidden">Mistress for Christmas</p>
+                        <p class="song-hidden">Rock Your Heart Out</p>
+                        <p class="song-hidden">Are You Ready</p>
+                        <p class="song-hidden">Got You by the Balls</p>
+                        <p class="song-hidden">Shot of Love</p>
+                        <p class="song-hidden">Let's Make It</p>
+                        <p class="song-hidden">Goodbye and Good Riddance to Bad Luck</p>
+                    </div>
+                    <div class="songs">
+                        <p class="song-hidden">If You Dare</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/acdc-13.png" alt="Ballbreaker" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Hard as Rock</p>
+                        <p class="song-hidden">Vocer You in Oil</p>
+                        <p class="song-hidden">The Furor</p>
+                        <p class="song-hidden">Boogie Man</p>
+                        <p class="song-hidden">The Honey Roll</p>
+                        <p class="song-hidden">Burnin' Alive</p>
+                        <p class="song-hidden">Hail Caesar</p>
+                        <p class="song-hidden">Love Bomb</p>
+                        <p class="song-hidden">Caught with Your Pants Down</p>
+                        <p class="song-hidden">Whiskey on the Rocks</p>
+                        <p class="song-hidden">Ballbreaker</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/acdc-14.png" alt="Stiff Upper Lip" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Stiff Upper Lip</p>
+                        <p class="song-hidden">Meltdown</p>
+                        <p class="song-hidden">House of Jazz</p>
+                        <p class="song-hidden">Hold Me Back</p>
+                        <p class="song-hidden">Safe in New York City</p>
+                        <p class="song-hidden">Can's Stand Still</p>
+                        <p class="song-hidden">Can't Stop Rock 'n' Roll</p>
+                        <p class="song-hidden">Satellite Blues</p>
+                        <p class="song-hidden">Damned</p>
+                        <p class="song-hidden">Come and Get It</p>
+                        <p class="song-hidden">All Screwed Up</p>
+                    </div>
+                    <div class="songs">
+                        <p class="song-hidden">Give It Up</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/acdc-15.png" alt="Black Ice" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Rock N Roll Train</p>
+                        <p class="song-hidden">Skies in Fire</p>
+                        <p class="song-hidden">Big Jack</p>
+                        <p class="song-hidden">Anything Goes</p>
+                        <p class="song-hidden">War Machine</p>
+                        <p class="song-hidden">Smash N Grab</p>
+                        <p class="song-hidden">Spoilin' for a Fight</p>
+                        <p class="song-hidden">Wheels</p>
+                        <p class="song-hidden">Decibel</p>
+                        <p class="song-hidden">Stormy May Day</p>
+                        <p class="song-hidden">She Likes Rock N Roll</p>
+                    </div>
+                    <div class="songs">
+                        <p class="song-hidden">Money Made</p>
+                        <p class="song-hidden">Rock N Roll Dream</p>
+                        <p class="song-hidden">Rocking All the Way</p>
+                        <p class="song-hidden">Black Ice</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/acdc-16.png" alt="Rock or Bust" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Rock or Bust</p>
+                        <p class="song-hidden">Play Ball</p>
+                        <p class="song-hidden">Rock the Blues Away</p>
+                        <p class="song-hidden">Miss Adventure</p>
+                        <p class="song-hidden">Dogs of War</p>
+                        <p class="song-hidden">Got Some Rock & Roll</p>
+                        <p class="song-hidden">Hard Times</p>
+                        <p class="song-hidden">Baptism By Fire</p>
+                        <p class="song-hidden">Rock the House</p>
+                        <p class="song-hidden">Sweet Candy</p>
+                        <p class="song-hidden">Emission Control</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/acdc-17.png" alt="POWER UP" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Realize</p>
+                        <p class="song-hidden">Rejection</p>
+                        <p class="song-hidden">Shot In The Dark</p>
+                        <p class="song-hidden">Through The Mists Of Time</p>
+                        <p class="song-hidden">Kick You When You're Down</p>
+                        <p class="song-hidden">Witch's Spell</p>
+                        <p class="song-hidden">Demon Fire</p>
+                        <p class="song-hidden">Wild Reputation</p>
+                        <p class="song-hidden">No Man's Land</p>
+                        <p class="song-hidden">Systems Down</p>
+                        <p class="song-hidden">Money Shot</p>
+                    </div>
+                    <div class="songs">
+                        <p class="song-hidden">Code Red</p>
+                    </div>
+                </div>
             </div>
         </section>
     </main>
@@ -61,5 +330,6 @@
 
     </footer>
     <script src="../js/features.js"></script>
+    <script src="../js/hideen.js"></script>
 </body>
 </html>

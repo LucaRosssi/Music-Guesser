@@ -37,23 +37,310 @@
 </head>
 <body>
     <main>
-        <h1>Music Guesser</h1>
-        <h2 class="subtitle">Demuestra cuanto sabes de música!</h2>
+        <nav>
+            <a href="../index.html" class="nav-link"><i class="fa fa-home nav-icon" aria-hidden="true"></i></a>
+            <!-- <h1>Music Guesser</h1> -->
+        </nav>
         <div class="band-title">
-            <img src="../assets/beatlles.png" alt="Logo The Beatles" class="banda-portada">
-            <h3>The Beatles</h3>
+            <img src="../assets/beatlles.png" alt="Logo Beatles" class="banda-portada">
+            <h3>Beatles</h3>
         </div>
-        <h4>Dale al boton para empezar!</h4>
-        <div class="button-container">
-            <button id="startButton" class="button escala">Iniciar</button>
-        </div>
-        <div id="gameMenu" hidden class="game-menu">
-            <input type="text" name="respuesta" id="respuesta" class="text-input" placeholder="Escribe tu respuesta aquí" >
-            <button id="restartButton" class="restart-btn escala"><i class="fa fa-refresh" aria-hidden="true"></i></button>
-        </div>
+        <h4>Escribi el nombre de la cancion!</h4>
+        <div id="gameMenu" class="game-menu">
+            <form>
+                <input type="text" name="respuesta" id="respuesta" class="text-input">
+            </form>
+            <button type="button" id="restartButton" class="restart-btn escala"><i class="fa fa-refresh" aria-hidden="true"></i></button>
+        </div> 
         <section>
             <div class="contenedor" id="contenedor">
-                
+                <div class= "disc-container">
+                    <img src="../assets/beatles-1.webp" alt="Please Please Me" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">I Saw Her Standing There</p>
+                        <p class="song-hidden">Misery</p>
+                        <p class="song-hidden">Anna (Go To Him)</p>
+                        <p class="song-hidden">Chains</p>
+                        <p class="song-hidden">Boys</p>
+                        <p class="song-hidden">Ask Me Why</p>
+                        <p class="song-hidden">Please Please Me</p>
+                        <p class="song-hidden">Love Me Do</p>
+                        <p class="song-hidden">P.S. I Love You</p>
+                        <p class="song-hidden">Baby It's You</p>
+                        <p class="song-hidden">Do You Want to Know a Secret</p>
+                    </div>
+                    <div class="songs">
+                        <p class="song-hidden">A Taste of Honey</p>
+                        <p class="song-hidden">There's a Place</p>
+                        <p class="song-hidden">Twist And Shout</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/beatles-2.webp" alt="With The Beatles" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">It Won't Be Long</p>
+                        <p class="song-hidden">All I've Got to Do</p>
+                        <p class="song-hidden">All My Loving</p>
+                        <p class="song-hidden">Don't Bother Me</p>
+                        <p class="song-hidden">Little Child</p>
+                        <p class="song-hidden">Till There Was You</p>
+                        <p class="song-hidden">Please Mister Postman</p>
+                        <p class="song-hidden">Roll Over Beethoven</p>
+                        <p class="song-hidden">Hold Me Tight</p>
+                        <p class="song-hidden">You Really Got a Hold on Me</p>
+                        <p class="song-hidden">I Wanna Be Your Man</p>
+                    </div>
+                    <div class="songs">
+                        <p class="song-hidden">Devil in Her Heart</p>
+                        <p class="song-hidden">Not a Second Time</p>
+                        <p class="song-hidden">Money (That's What I Want)</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/beatles-3.webp" alt="A Hard Day's Night" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">A Hard Day's Night</p>
+                        <p class="song-hidden">I Should Have Known Better</p>
+                        <p class="song-hidden">If I Fell</p>
+                        <p class="song-hidden">I'm Happy Just to Dance With You</p>
+                        <p class="song-hidden">And I Love Her</p>
+                        <p class="song-hidden">Tell Me Why</p>
+                        <p class="song-hidden">Can't Buy Me Love</p>
+                        <p class="song-hidden">Any Time At All</p>
+                        <p class="song-hidden">I'll Cry Instead</p>
+                        <p class="song-hidden">Things We Said Today</p>
+                        <p class="song-hidden">When I Get Home</p>
+                    </div>
+                    <div class="songs">
+                        <p class="song-hidden">You Can't Do That</p>
+                        <p class="song-hidden">I'll Be Back</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/beatles-4.webp" alt="Beatles for Sale" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">No Reply</p>
+                        <p class="song-hidden">I'm a Loser</p>
+                        <p class="song-hidden">Baby's in Black</p>
+                        <p class="song-hidden">Rock And Roll Music</p>
+                        <p class="song-hidden">I'll Follow the Sun</p>
+                        <p class="song-hidden">Mr Moonlight</p>
+                        <p class="song-hidden">Kansas City/Hey-Hey-Hey-Hey</p>
+                        <p class="song-hidden">Eight Days a Week</p>
+                        <p class="song-hidden">Words of Love</p>
+                        <p class="song-hidden">Honey Don't</p>
+                        <p class="song-hidden">Every Little Thing</p>
+                    </div>
+                    <div class="songs">
+                        <p class="song-hidden">I Don't Want to Spoil the Party</p>
+                        <p class="song-hidden">What You're Doing</p>
+                        <p class="song-hidden">Everybody's Trying to Be My Baby</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/beatles-5.webp" alt="Help!" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Help!</p>
+                        <p class="song-hidden">The Night Before</p>
+                        <p class="song-hidden">You've Got to Hide Your Love Away</p>
+                        <p class="song-hidden">I Need You</p>
+                        <p class="song-hidden">Another Girl</p>
+                        <p class="song-hidden">You're Going to Lose That Girl</p>
+                        <p class="song-hidden">Ticket to Ride</p>
+                        <p class="song-hidden">Act Naturally</p>
+                        <p class="song-hidden">It's Only Love</p>
+                        <p class="song-hidden">You Like Me Too Much</p>
+                        <p class="song-hidden">Tell Me What You See</p>
+                    </div>
+                    <div class="songs">
+                        <p class="song-hidden">I've Just Seen a Face</p>
+                        <p class="song-hidden">Yesterday</p>
+                        <p class="song-hidden">Dizzi Miss Lizzy</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/beatles-6.webp" alt="Rubber Soul" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Drive Me Car</p>
+                        <p class="song-hidden">Norwegian Wood</p>
+                        <p class="song-hidden">Yon Won't See Me</p>
+                        <p class="song-hidden">Nowhere Man</p>
+                        <p class="song-hidden">Think for Yourself</p>
+                        <p class="song-hidden">The Word</p>
+                        <p class="song-hidden">Michelle</p>
+                        <p class="song-hidden">What Goes On</p>
+                        <p class="song-hidden">Girl</p>
+                        <p class="song-hidden">I'm Looking Through You</p>
+                        <p class="song-hidden">In My Life</p>
+                    </div>
+                    <div class="songs">
+                        <p class="song-hidden">Wait</p>
+                        <p class="song-hidden">If I Needed Someone</p>
+                        <p class="song-hidden">Run for Your Life</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/beatles-7.webp" alt="Revolver" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Taxman</p>
+                        <p class="song-hidden">Eleanor Rigby</p>
+                        <p class="song-hidden">I'm Only Sleeping</p>
+                        <p class="song-hidden">Love You To</p>
+                        <p class="song-hidden">Here, There and Everywhere</p>
+                        <p class="song-hidden">Yellow Submarine</p>
+                        <p class="song-hidden">She Said She Said</p>
+                        <p class="song-hidden">Good Day Sunshine</p>
+                        <p class="song-hidden">And Your Bird Can Sing</p>
+                        <p class="song-hidden">For No One</p>
+                        <p class="song-hidden">Doctor Robert</p>
+                    </div>
+                    <div class="songs">
+                        <p class="song-hidden">I Want to Tell You</p>
+                        <p class="song-hidden">Got to Get You Into My Life</p>
+                        <p class="song-hidden">Tomorrow Never Knows</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/beatles-8.webp" alt="Sgt. Pepper's Lonely Hearts Club Band" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Sgt. Pepper's Lonely Hearts Club Band</p>
+                        <p class="song-hidden">With a Little Help from My Friends</p>
+                        <p class="song-hidden">Lucy in the Sky with Diamonds</p>
+                        <p class="song-hidden">Getting Better</p>
+                        <p class="song-hidden">Fixing a Hole</p>
+                        <p class="song-hidden">She's Leaving Home</p>
+                        <p class="song-hidden">Being for the Benefit of Mr. Kite!</p>
+                        <p class="song-hidden">Within You Without You</p>
+                        <p class="song-hidden">When I'm Sixty-Four</p>
+                        <p class="song-hidden">Lovely Rita</p>
+                    </div>
+                    <div class="songs">
+                        <p class="song-hidden">Good Morning Good Morning</p>
+                        <p class="song-hidden">Sgt. Pepper's Lonely Hearts Club Band - Reprise</p>
+                        <p class="song-hidden">A Day in the Life</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/beatles-9.webp" alt="Magical Mistery Tour" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Magical Mystery Tour</p>
+                        <p class="song-hidden">The Fool on the Hill</p>
+                        <p class="song-hidden">Flying</p>
+                        <p class="song-hidden">Blue Jay Way</p>
+                        <p class="song-hidden">Your Mother Should Know</p>
+                        <p class="song-hidden">I Am the Walrus</p>
+                        <p class="song-hidden">Hello, Goodbye</p>
+                        <p class="song-hidden">Strawberry Fields Forever</p>
+                        <p class="song-hidden">Penny Lane</p>
+                        <p class="song-hidden">Baby, You're a Rich Man</p>
+                        <p class="song-hidden">All You Need is Love</p>
+                    </div>
+                    <div class="songs">
+                        <p class="song-hidden">Devil in Her Heart</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/beatles-10.webp" alt="The White Album" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Back in the U.S.S.R.</p>
+                        <p class="song-hidden">Dear Prudence</p>
+                        <p class="song-hidden">Glass Onion</p>
+                        <p class="song-hidden">Ob-La-Di, Ob-La-Da</p>
+                        <p class="song-hidden">Wild Honey Pie</p>
+                        <p class="song-hidden">The Continuing Story of Bungalow Bill</p>
+                        <p class="song-hidden">While My Guitar Gently Weeps</p>
+                        <p class="song-hidden">Happiness Is a Warm Gun</p>
+                        <p class="song-hidden">Martha My Dear</p>
+                        <p class="song-hidden">I'm So Tired</p>
+                        <p class="song-hidden">Blackbird</p>
+                    </div>
+                    <div class="songs">
+                        <p class="song-hidden">Piggies</p>
+                        <p class="song-hidden">Rocky Raccoon</p>
+                        <p class="song-hidden">Don't Pass Me By</p>
+                        <p class="song-hidden">Why Don't We Do It in the Road?</p>
+                        <p class="song-hidden">I Will</p>
+                        <p class="song-hidden">Julia</p>
+                        <p class="song-hidden">Birthday</p>
+                        <p class="song-hidden">Yes Blue</p>
+                        <p class="song-hidden">Mother Nature's Son</p>
+                        <p class="song-hidden">Everybody's Got Something to Hide Except Me and My Monkey</p>
+                    </div>
+                     <div class="songs">
+                        <p class="song-hidden">Sexy Sadie</p>
+                        <p class="song-hidden">Helter Skelter</p>
+                        <p class="song-hidden">Long, Long, Long</p>
+                        <p class="song-hidden">Revolution 1</p>
+                        <p class="song-hidden">Honey Pie</p>
+                        <p class="song-hidden">Savoy Truffle</p>
+                        <p class="song-hidden">Cry Baby Cry</p>
+                        <p class="song-hidden">Revolution 9</p>
+                        <p class="song-hidden">Good Night</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/beatles-11.webp" alt="Yellow Submarine" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Yellow Submarine</p>
+                        <p class="song-hidden">Only a Northern Song</p>
+                        <p class="song-hidden">All Together Now</p>
+                        <p class="song-hidden">Hey Bulldog</p>
+                        <p class="song-hidden">I'ts All Too Much</p>
+                        <p class="song-hidden">All You Need Is Love</p>
+                        <p class="song-hidden">Pepperman</p>
+                        <p class="song-hidden">Sea of Time</p>
+                        <p class="song-hidden">Sea of Holes</p>
+                        <p class="song-hidden">Sea of Monsters</p>
+                        <p class="song-hidden">March of the Meanies</p>
+                    </div>
+                    <div class="songs">
+                        <p class="song-hidden">Pepperland Lais Waste</p>
+                        <p class="song-hidden">Yellow Submarine in Pepperland</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/beatles-12.webp" alt="Abbey Road" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Come Together</p>
+                        <p class="song-hidden">Something</p>
+                        <p class="song-hidden">Maxwell's Silver Hammer</p>
+                        <p class="song-hidden">Oh! Darling</p>
+                        <p class="song-hidden">Octopu's Garden</p>
+                        <p class="song-hidden">I Want You (She's So Heavy)</p>
+                        <p class="song-hidden">Here Comes the Sun</p>
+                        <p class="song-hidden">Because</p>
+                        <p class="song-hidden">You Never Give me Your Money</p>
+                        <p class="song-hidden">Sun King</p>
+                    </div>
+                    <div class="songs">
+                        <p class="song-hidden">Mean Mr. Mustard</p>
+                        <p class="song-hidden">Polytheme Pam</p>
+                        <p class="song-hidden">She Came in Through the Bathroom Window</p>
+                        <p class="song-hidden">Golden Slumber</p>
+                        <p class="song-hidden">Carry That Weight</p>
+                        <p class="song-hidden">The End</p>
+                        <p class="song-hidden">Her Majesty</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/beatles-13.webp" alt="Let It Be" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Two of Us</p>
+                        <p class="song-hidden">Dig a Pony</p>
+                        <p class="song-hidden">Across the Universe</p>
+                        <p class="song-hidden">I Me Mine</p>
+                        <p class="song-hidden">Dig It</p>
+                        <p class="song-hidden">Let It Be</p>
+                        <p class="song-hidden">Maggie Mae</p>
+                        <p class="song-hidden">I've Got a Feeling</p>
+                        <p class="song-hidden">One After 909</p>
+                        <p class="song-hidden">The Long and Winding Road</p>
+                        <p class="song-hidden">For You Blue</p>
+                    </div>
+                    <div class="songs">
+                        <p class="song-hidden">Get Back</p>
+                    </div>
+                </div>
             </div>
         </section>
     </main>
@@ -61,5 +348,6 @@
 
     </footer>
     <script src="../js/features.js"></script>
+    <script src="../js/hideen.js"></script>
 </body>
 </html>

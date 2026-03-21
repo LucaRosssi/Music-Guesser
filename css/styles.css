@@ -34,6 +34,23 @@
   color: var(--primary-text-color);
 }	
 
+/* Navbar */
+.nav-link {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin: 20px;
+}
+
+.nav-link:hover {
+    background-color: #053049;
+}
+
+.nav-icon {
+    color: var(--fourth-color);
+    font-size: 2em;
+}
+
 /*Body*/
 
 body {
@@ -46,7 +63,7 @@ h1, h2, h3, h4 {
 }
 
 h1 {
-    margin-top: 100px;
+    margin-top: 40px;
     font-size: 4em;
     color: var(--fourth-color);
 }
@@ -54,7 +71,7 @@ h1 {
 .subtitle {
     font-size: 1.5em;
     color: var(--third-color);
-    margin-bottom: 110px;
+    margin-bottom: 80px;
 }
 
 .contenedor {
@@ -138,4 +155,62 @@ h1 {
     background-color: #a51a1a;
     border: none;
     border-radius: 5px;
+}
+
+.disc-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 10px;
+    background-color: var(--primary-color);
+    border: 2px solid var(--third-color);
+    border-radius: 10px;
+    height: 575px;
+}
+
+.album-portada-mini {
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.song-hidden {
+    width: 167px;
+    font-size: 0.8em;
+    padding: 5px;
+    background-color: var(--secondary-color);
+    border-radius: 10px;
+    color: var(--secondary-color);
+    border: 1px groove var(--third-color);
+}
+
+.song {
+    width: 167px;
+    font-size: 0.8em;
+    padding: 5px;
+    border-radius: 10px;
+    color: var(--secondary-color);
+    background-color: var(--fourth-color);
+    border: none;
+}
+
+.error-message {
+    margin-top: 8px;
+    background-color: #a51a1a;
+    color: var(--aliceblue);
+    padding: 8px;
+    border-radius: 8px;
+    font-size: 0.9em;
+}
+
+.hidden {
+    display: none;
+}
+
+.puntos {
+    text-align: center;
+    font-size: 1.2em;
+    color: var(--third-color);
+    margin-top: 20px;
 }

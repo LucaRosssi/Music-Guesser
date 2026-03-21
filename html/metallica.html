@@ -37,23 +37,235 @@
 </head>
 <body>
     <main>
-        <h1>Music Guesser</h1>
-        <h2 class="subtitle">Demuestra cuanto sabes de música!</h2>
+        <nav>
+            <a href="../index.html" class="nav-link"><i class="fa fa-home nav-icon" aria-hidden="true"></i></a>
+            <!-- <h1>Music Guesser</h1> -->
+        </nav>
         <div class="band-title">
-            <img src="../assets/metalica.png" alt="Logo Metallica" class="banda-portada">
-            <h3>Metallica</h3>
+            <img src="../assets/acdc.png" alt="Logo AC/DC" class="banda-portada">
+            <h3>AC/DC</h3>
         </div>
-        <h4>Dale al boton para empezar!</h4>
-        <div class="button-container">
-            <button id="startButton" class="button escala">Iniciar</button>
-        </div>
-        <div id="gameMenu" hidden class="game-menu">
-            <input type="text" name="respuesta" id="respuesta" class="text-input" placeholder="Escribe tu respuesta aquí" >
-            <button id="restartButton" class="restart-btn escala"><i class="fa fa-refresh" aria-hidden="true"></i></button>
-        </div>
+        <h4>Escribi el nombre de la cancion!</h4>
+        <div id="gameMenu" class="game-menu">
+            <form autocomplete="off">
+                <input type="text" name="respuesta" id="respuesta" class="text-input">
+                <div id="emptyMessage" class="error-message hidden">
+                    Por favor, introduce una respuesta!
+                </div>
+                <div id="wrongMessage" class="error-message hidden">
+                    ¡Respuesta incorrecta! Intenta de nuevo.
+                </div>
+            </form>
+            <button type="button" id="restartButton" class="restart-btn escala"><i class="fa fa-refresh" aria-hidden="true"></i></button>
+            <!-- <dialog  id="emptyMessage">
+                <p class="error-message">Por favor, introduce una respuesta!</p>
+            </dialog> -->
+        </div> 
+        <p class="puntos">Puntos: <span id="puntos"></span></p>
         <section>
             <div class="contenedor" id="contenedor">
                 
+                <div class= "disc-container">
+                    <img src="../assets/metallica-1.webp" alt="Kill Em All" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Hit the Lights</p>
+                        <p class="song-hidden">The Four Horsemen</p>
+                        <p class="song-hidden">Motorbreath</p>  
+                        <p class="song-hidden">Jump in the Fire</p>
+                        <p class="song-hidden">(Anesthesia) Pulling Teeth</p>
+                        <p class="song-hidden">Whiplash</p>
+                        <p class="song-hidden">Phantom Lord</p>
+                        <p class="song-hidden">No Remorse</p>
+                        <p class="song-hidden">Seek & Destroy</p>
+                        <p class="song-hidden">Metal Millitia</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/metallica-2.webp" alt="Ride the Lightning" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Fighting Fire with Fire</p>
+                        <p class="song-hidden">Ride the Lightning</p>
+                        <p class="song-hidden">For Whom the Bell Tolls</p>
+                        <p class="song-hidden">Fade to Black</p>
+                        <p class="song-hidden">Trapped Under Ice</p>
+                        <p class="song-hidden">Escape</p>
+                        <p class="song-hidden">Creeping Death</p>
+                        <p class="song-hidden">The Call of Ktulu</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/metallica-3.webp" alt="Master of Puppets" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Battery</p>
+                        <p class="song-hidden">Master of Puppets</p>
+                        <p class="song-hidden">The Thing That Should Not Be</p>
+                        <p class="song-hidden">Welcome Home (Sanitarium)</p>
+                        <p class="song-hidden">Disposable Heroes</p>
+                        <p class="song-hidden">Leper Messiah</p>
+                        <p class="song-hidden">Orion</p>
+                        <p class="song-hidden">Damage, Inc.</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/metallica-4.webp" alt="...And Justice for All" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Blackened</p>
+                        <p class="song-hidden">...And Justice for All</p>
+                        <p class="song-hidden">Eye of the Beholder</p>
+                        <p class="song-hidden">One</p>
+                        <p class="song-hidden">The Shortest Straw</p>
+                        <p class="song-hidden">Harvester of Sorrow</p>
+                        <p class="song-hidden">The Frayed Ends of Sanity</p>
+                        <p class="song-hidden">To Live is to Die</p>
+                        <p class="song-hidden">Dyer Eve</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/metallica-5.webp" alt="The Black Album" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Enter Sandman</p>
+                        <p class="song-hidden">Sad But True</p>
+                        <p class="song-hidden">Holier Than Thou</p>
+                        <p class="song-hidden">The Unforgiven</p>
+                        <p class="song-hidden">Wherever I May Roam</p>
+                        <p class="song-hidden">Don't Tread on Me</p>
+                        <p class="song-hidden">Through the Never</p>
+                        <p class="song-hidden">Nothing Else Matters</p>
+                        <p class="song-hidden">Of Wolf and Man</p>
+                        <p class="song-hidden">The God That Failed</p>
+                        <p class="song-hidden">My Friend of Misery</p>
+                        <p class="song-hidden">The Struggle Within</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/metallica-6.webp" alt="Load" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Ain't My Bitch</p>
+                        <p class="song-hidden">2x4</p>
+                        <p class="song-hidden">The House Jack Built</p>
+                        <p class="song-hidden">Until It Sleeps</p>
+                        <p class="song-hidden">King Nothing</p>
+                        <p class="song-hidden">Hero of the Day</p>
+                        <p class="song-hidden">Bleeding Me</p>
+                        <p class="song-hidden">Cure</p>
+                        <p class="song-hidden">Poor Twisted Me</p>
+                        <p class="song-hidden">Wasting My Hate</p>
+                        <p class="song-hidden">Mama Said</p>
+                        <p class="song-hidden">Thorn Within</p>
+                    </div>
+                    <div class="songs">
+                        <p class="song-hidden">Ronnie</p>
+                        <p class="song-hidden">The Outlaw Torn</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/metallica-7.webp" alt="Reload" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Fuel</p>
+                        <p class="song-hidden">The Memory Remains</p>
+                        <p class="song-hidden">Devil's Dance</p>
+                        <p class="song-hidden">The Unforgiven II</p>
+                        <p class="song-hidden">Here, There and Everywhere</p>
+                        <p class="song-hidden">Better Than You</p>
+                        <p class="song-hidden">Slither</p>
+                        <p class="song-hidden">Carpe Diem Baby</p>
+                        <p class="song-hidden">Bad Seed</p>
+                        <p class="song-hidden">Where the Wild Things Are</p>
+                        <p class="song-hidden">Prince Charming</p>
+                    </div>
+                    <div class="songs">
+                        <p class="song-hidden">Low Man's Lyric</p>
+                        <p class="song-hidden">Attitude</p>
+                        <p class="song-hidden">Fixxxer</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/metallica-8.webp" alt="St. Anger" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Frantic</p>
+                        <p class="song-hidden">St. Anger</p>
+                        <p class="song-hidden">Some Kind of Monster</p>
+                        <p class="song-hidden">Dirty Window</p>
+                        <p class="song-hidden">Invisible Kid</p>
+                        <p class="song-hidden">My World</p>
+                        <p class="song-hidden">Shoot Me Again</p>
+                        <p class="song-hidden">Sweet Amber</p>
+                        <p class="song-hidden">The Unnamed Feeling</p>
+                        <p class="song-hidden">Purify</p>
+                        <p class="song-hidden">All Within My Hands</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/metallica-9.webp" alt="Death Magnetic" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">That Was Just Your Life</p>
+                        <p class="song-hidden">The End of the Line</p>
+                        <p class="song-hidden">Broken, Beat & Scarred</p>
+                        <p class="song-hidden">The Day That Never Comes</p>
+                        <p class="song-hidden">All Nightmare Long</p>
+                        <p class="song-hidden">Cyanide</p>
+                        <p class="song-hidden">The Unforgiven III</p>
+                        <p class="song-hidden">The Judas Kid</p>
+                        <p class="song-hidden">Suicide & Redemption</p>
+                        <p class="song-hidden">My Apocalypse</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/metallica-10.webp" alt="Lulu" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Brandenburg Gate</p>
+                        <p class="song-hidden">The View</p>
+                        <p class="song-hidden">Pumping Blood</p>
+                        <p class="song-hidden">Mistress Dread</p>
+                        <p class="song-hidden">Iced Honey</p>
+                        <p class="song-hidden">Cheat on Me</p>
+                        <p class="song-hidden">Frustration</p>
+                        <p class="song-hidden">Little Dog</p>
+                        <p class="song-hidden">Dragon</p>
+                        <p class="song-hidden">Junior Dad</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/metallica-11.webp" alt="Hardwired... to Self-Destruct" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">Hardwired</p>
+                        <p class="song-hidden">Atlas, Rise!</p>
+                        <p class="song-hidden">Now That We're Dead</p>
+                        <p class="song-hidden">Moth Into Flame</p>
+                        <p class="song-hidden">Dread No More</p>
+                        <p class="song-hidden">Halo on Fire</p>
+                        <p class="song-hidden">Confusion</p>
+                        <p class="song-hidden">ManUNkind</p>
+                        <p class="song-hidden">Here Comes Revenge</p>
+                        <p class="song-hidden">Am I Savage?</p>
+                        <p class="song-hidden">Murder One</p>
+                        <p class="song-hidden">Spit Out the Bone</p>
+                    </div>
+                    <div class="songs">
+                        <p class="song-hidden">Lord of Summer</p>
+                        <p class="song-hidden">Ronnie Rising Medley</p>
+                        <p class="song-hidden">When a Blind Man Cries</p>
+                        <p class="song-hidden">Remember Tomorrow</p>
+                    </div>
+                </div>
+                <div class= "disc-container">
+                    <img src="../assets/metallica-12.webp" alt="72 Seasons" class="album-portada-mini">
+                    <div class="songs">
+                        <p class="song-hidden">72 Seasons</p>
+                        <p class="song-hidden">Shadows Follow</p>
+                        <p class="song-hidden">Screaming Suicide</p>
+                        <p class="song-hidden">Sleepwalk! My Life Away</p>
+                        <p class="song-hidden">You Must Burn!</p>
+                        <p class="song-hidden">Lux Aeterna</p>
+                        <p class="song-hidden">Crown of Barbed Wire</p>
+                        <p class="song-hidden">Chasing Light</p>
+                        <p class="song-hidden">If Darkness Had a Son</p>
+                        <p class="song-hidden">Too Far Gone?</p>
+                        <p class="song-hidden">Room of Mirrors</p>
+                        <p class="song-hidden">Inamorata</p>
+                    </div>
+                </div>
+            </div>
             </div>
         </section>
     </main>
@@ -61,5 +273,6 @@
 
     </footer>
     <script src="../js/features.js"></script>
+    <script src="../js/hideen.js"></script>
 </body>
 </html>

@@ -95,3 +95,4 @@ function crearGuiaPopular(guia, index = 0) {
     div.innerHTML = crearCardGuia(guia.img, guia.titulo, guia.link);
     return div;
 }
+
